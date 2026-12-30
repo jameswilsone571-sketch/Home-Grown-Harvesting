@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowRight, ArrowUpRight, Menu, X, Leaf, Sprout, Sun, Heart, ShoppingBag, Plus, Minus, ChevronDown, Instagram, Mail, MapPin, Truck, Check } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Menu, X, Leaf, Sprout, Sun, Heart, ShoppingBag, Plus, Minus, ChevronDown, Mail, MapPin, Truck, Check } from 'lucide-react'
 import { PRODUCTS, GROWING, FAQS, IMAGES } from './data/products'
 import './App.css'
 
